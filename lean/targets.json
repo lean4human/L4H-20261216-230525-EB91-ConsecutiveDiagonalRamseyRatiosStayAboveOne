@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230525-EB91-ConsecutiveDiagonalRamseyRatiosStayAboveOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1ae990db0cfbe8ff91aa935c6c37aea813c0516ce307098e54d7e619291cb02e",
+      "source": {
+        "revision": "2f97378a83e57340e157db1a4c1bcd0454ee5cba",
+        "path": "README.md",
+        "sha256": "1c723af7e88050a396db10f23b5f649135b102b2dc0b8316515fe58ff2125c3f",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 812, first question in the problem statement, asking for a fixed positive margin above one in the ratio of consecutive diagonal Ramsey numbers. The entry cites Er91, volume 1, pp. 397–406.",
+        "prior_credit": "Paul Erdős is credited with asking the consecutive-ratio question in Erdős Problems 812."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist a real constant $c>0$ and a positive integer $n_0$ such that the following inequality holds for every integer $n\\ge n_0$?\n$$\n\\frac{R(n+1)}{R(n)}\\ge 1+c\n$$",
+          "title": "Do consecutive diagonal Ramsey numbers have a uniform ratio bound above one?",
+          "value": "The formal statement asks for a single positive margin that works for every sufficiently large index. It makes the uniform relative increase a precise question about the classical two-colour diagonal sequence."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $c>0$ 和正整数 $n_0$，使下式对每个整数 $n\\ge n_0$ 都成立？\n$$\n\\frac{R(n+1)}{R(n)}\\ge 1+c\n$$",
+          "title": "相邻对角拉姆齐数之比是否有严格大于一的统一下界？",
+          "value": "形式化命题要求同一个正数增量适用于每个充分大的下标，明确了经典双色对角拉姆齐数列的相对增幅问题。"
+        }
+      }
+    }
+  }
 }
